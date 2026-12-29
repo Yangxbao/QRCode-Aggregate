@@ -1,10 +1,8 @@
-# ScanAggregator — 扫码聚合 App | QRCode Aggregate
+<img src=".github/cover.svg" width="100%" alt="ScanAggregator — QR Code  /  App Schemes" />
 
-[简体中文](README.md) | [English](README_EN.md)
+**ScanAggregator**　相机或相册识别二维码，按本地规则打开对应应用。支持生成二维码、管理历史记录，无需网络权限。
 
-一个纯本地实现的 Android 二维码聚合工具：相机 / 相册识码 → 本地规则识别平台 → Scheme 唤起或复制链接。支持自定义识别规则、应用快捷启动、历史记录、二维码生成，**无任何网络权限**。
-
-当前版本 1.1.0 · [下载 APK（Releases）](https://github.com/Yangxbao/QRCode-Aggregate/releases) · [开源协议 MIT](LICENSE)
+[APK](https://github.com/Yangxbao/QRCode-Aggregate/releases)　·　[下载](#下载安装普通用户)　·　[界面](#项目截图)　·　[编译](#开发者编译教程)　·　[English](README_EN.md)
 
 ## 功能清单
 
